@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Anjali Rajesh Yadav</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>I am <span class="typing"></span></h1>
+  <p class="intro">FY BSc(CA) Student</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+  <img src="your-photo.jpg" id="myImg" alt="profile" class="small-img">
+
+  <h2>About Me</h2>
+  <br><br>
+
+  <p class="intro">
+    I am a BSc(CA) student focused on front-end web development. I have built projects like a calculator and responsive websites using HTML, CSS, and JavaScript. I am currently improving my skills by building real-world mini projects and learning how to structure clean and responsive web pages.
+  </p>
+
+</section>
+
+<!-- IMAGE MODAL (IMPORTANT: placed at bottom) -->
+<div id="modal" class="modal">
+  <span id="close">&times;</span>
+  <img class="modal-content" id="bigImg">
+</div>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+
+  <h2>Projects</h2>
+  <br><br>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Calculator Website</h3>
+      <p>Simple calculator using HTML, CSS and JavaScript.</p>
+      <button onclick="window.open('calculator/index.html')">
+        View Project
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>HTML Website</h3>
+      <p>A basic website made using HTML and CSS.</p>
+      <button onclick="window.open('html-site/index.html')">
+        View Project
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>This portfolio website showing my work.</p>
+      <button onclick="window.open('index.html')">
+        View Project
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+
+  <h2>Contact Me</h2>
+
+  <p>Email: anjaliyadav.2508ar@gmail.com</p>
+
+  <button onclick="window.location.href='mailto:anjaliyadav.2508ar@gmail.com'">
+    Email Me
+  </button>
+
+  <br><br>
+
+  <button onclick="window.open('https://mail.google.com/mail/?view=cm&to=anjaliyadav.2508ar@gmail.com')">
+    Open Gmail
+  </button>
+
+  <br><br>
+
+  <p>WhatsApp no.: +91 98 6005 5431</p>
+
+  <button onclick="window.open('https://wa.me/918960055431','_blank')">
+    WhatsApp Me
+  </button>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
